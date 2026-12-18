@@ -4,9 +4,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GOLDHEN HOST PS4</title>
+<title>GOLDHEN PS4 HOST</title>
+
 <style>
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -14,114 +17,114 @@ body {
   color: #e8bd48;
   font-family: Arial, sans-serif;
   text-align: center;
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
 }
 
-main {
+.container {
   width: 90%;
-  max-width: 850px;
+  max-width: 650px;
+  margin: 80px auto;
   padding: 35px 20px;
-  border: 1px solid #a78329;
+  background: #151515;
+  border: 2px solid #b58b32;
   border-radius: 15px;
-  background: #111;
-  box-shadow: 0 0 30px #a7832933;
 }
 
 h1 {
-  font-size: 45px;
-  letter-spacing: 5px;
-  text-shadow: 0 0 15px #c99c35;
+  font-size: 42px;
+  text-shadow: 0 0 15px #e8bd48;
 }
 
-p { color: #aaa; }
+.subtitle {
+  color: #aaa;
+}
 
 select, button {
-  width: 85%;
+  display: block;
+  width: 90%;
   max-width: 400px;
-  padding: 18px;
-  margin: 12px;
-  border-radius: 7px;
-  font-size: 20px;
+  margin: 20px auto;
+  padding: 17px;
+  font-size: 18px;
+  border-radius: 8px;
 }
 
 select {
-  background: #202020;
+  background: #222;
   color: #e8bd48;
-  border: 1px solid #a78329;
+  border: 1px solid #b58b32;
 }
 
 button {
   background: linear-gradient(90deg,#a78329,#f3d477);
-  color: #111;
-  font-weight: bold;
   border: none;
+  font-weight: bold;
   cursor: pointer;
-}
-
-button:focus, select:focus {
-  outline: 3px solid white;
 }
 
 #status {
   margin-top: 25px;
-  color: #e8bd48;
-  min-height: 30px;
+  color: white;
+  min-height: 45px;
 }
 
 footer {
-  margin-top: 40px;
-  color: #666;
-  font-size: 13px;
+  margin-top: 35px;
+  color: #777;
+  font-size: 12px;
 }
 </style>
 </head>
+
 <body>
-<main>
-  <h1>GOLDHEN</h1>
-  <p>PLAYSTATION 4 HOST</p>
 
-  <h2>Selecciona tu firmware</h2>
+<div class="container">
 
-  <select id="firmware">
-    <option value="13.52">Firmware 13.52</option>
-    <option value="13.53">Firmware 13.53</option>
-    <option value="13.54">Firmware 13.54</option>
-    <option value="13.55">Firmware 13.55</option>
-    <option value="13.60">Firmware 13.60</option>
-    <option value="13.70">Firmware 13.70</option>
-    <option value="13.73">Firmware 13.73</option>
-    <option value="13.75">Firmware 13.75</option>
-    <option value="14.00">Firmware 14.00</option>
-    <option value="14.02">Firmware 14.02</option>
-    <option value="14.04">Firmware 14.04</option>
-    <option value="14.05">Firmware 14.05</option>
-  </select>
+<h1>GOLDHEN</h1>
 
-  <br>
+<p class="subtitle">PLAYSTATION 4 HOST</p>
 
-  <button onclick="startHost()">
-    INICIAR GOLDHEN
-  </button>
+<h2>Selecciona tu firmware</h2>
 
-  <div id="status">HOST PREPARADO</div>
+<select id="firmware">
+<option value="14.05">Firmware 14.05</option>
+<option value="14.04">Firmware 14.04</option>
+<option value="14.02">Firmware 14.02</option>
+<option value="14.00">Firmware 14.00</option>
+</select>
 
-  <footer>
-    GOLDHEN HOST PS4 · INTERFAZ WEB
-  </footer>
-</main>
+<button onclick="checkHost()">
+COMPROBAR HOST
+</button>
+
+<div id="status">
+HOST CARGADO
+</div>
+
+<footer>
+GOLDHEN PS4 HOST · 2026
+</footer>
+
+</div>
 
 <script>
-function startHost() {
-  const version =
+function checkHost() {
+
+  const firmware =
     document.getElementById("firmware").value;
 
-  document.getElementById("status").textContent =
-    "Firmware seleccionado: " + version +
-    " · Host de demostración preparado.";
+  const status =
+    document.getElementById("status");
+
+  status.textContent =
+    "Firmware seleccionado: " + firmware;
+
+  if (firmware === "14.05") {
+    status.textContent =
+      "Firmware 14.05 seleccionado. Compatibilidad pendiente de verificar.";
+  }
+
 }
 </script>
+
 </body>
 </html>
