@@ -1,58 +1,76 @@
-
 * {
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  min-height: 100vh;
-  background: #080808;
-  color: #e8bd48;
-  font-family: Arial, sans-serif;
-  text-align: center;
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #25200c, #080808 65%);
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .container {
-  width: 90%;
-  max-width: 650px;
-  margin: 70px auto;
-  padding: 35px 20px;
-  background: #151515;
-  border: 2px solid #b58b32;
-  border-radius: 15px;
-  box-shadow: 0 0 25px #b58b3244;
+    width: 90%;
+    max-width: 500px;
+    padding: 40px 25px;
+    text-align: center;
+    background: #111;
+    border: 1px solid #b99528;
+    border-radius: 18px;
+    box-shadow: 0 0 30px #b9952833;
 }
 
 h1 {
-  font-size: 42px;
-  text-shadow: 0 0 15px #e8bd48;
+    color: #e5bd45;
+    font-size: 34px;
+    margin-bottom: 12px;
+    letter-spacing: 3px;
 }
 
-select, button {
-  display: block;
-  width: 90%;
-  max-width: 400px;
-  margin: 20px auto;
-  padding: 17px;
-  border-radius: 8px;
-  font-size: 18px;
+p {
+    color: #aaa;
+    margin-bottom: 25px;
 }
 
 select {
-  background: #222;
-  color: #e8bd48;
-  border: 1px solid #b58b32;
+    width: 100%;
+    padding: 14px;
+    background: #1c1c1c;
+    color: white;
+    border: 1px solid #b99528;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-bottom: 18px;
 }
 
 button {
-  background: linear-gradient(90deg,#a78329,#f3d477);
-  color: #111;
-  border: none;
-  font-weight: bold;
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(90deg, #a77c12, #f2d36b);
+    color: #111;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px #e5bd4580;
 }
 
 #status {
-  margin-top: 25px;
-  min-height: 45px;
-  color: white;
+    margin-top: 22px;
+    padding: 12px;
+    background: #1b1b1b;
+    border-radius: 8px;
+    color: #e5bd45;
+    font-size: 14px;
 }
