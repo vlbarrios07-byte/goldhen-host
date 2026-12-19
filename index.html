@@ -73,6 +73,7 @@ footer {
   font-size: 12px;
 }
 </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -106,25 +107,7 @@ GOLDHEN PS4 HOST · 2026
 
 </div>
 
-<script>
-function checkHost() {
 
-  const firmware =
-    document.getElementById("firmware").value;
-
-  const status =
-    document.getElementById("status");
-
-  status.textContent =
-    "Firmware seleccionado: " + firmware;
-
-  if (firmware === "14.05") {
-    status.textContent =
-      "Firmware 14.05 seleccionado. Compatibilidad pendiente de verificar.";
-  }
-
-}
-</script>
-
+<script src="script.js"></script>
 </body>
 </html>
